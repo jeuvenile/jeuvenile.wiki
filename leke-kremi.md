@@ -2,7 +2,9 @@ Nemlendirici bakım kiti erkeklerinde kullanması gereken ürünler arasında ye
 
 Yüz Temizliği Oldukça Önemlidir
 Bakım kremleri öncesinde yüz temizliğinin yapılması gerekir. Erkeklerin tıkanmış olan gözenekleri ve oluşan kirden cildi arındırmak için cilt temizleyicisinin kullanılması gerekir. Yüz temizleyicileri cildin doğal dengesinde herhangi bir bozulmaya neden olmadan cildin kirden arınmasına yardımcı olur. Cilt temizleyicilerinin hem sabah hem de akşam kullanılması gerekir. Yüz temizleme sayesinde cildin doğal yapısına herhangi bir zarar gelmeden kir ve yağdan arındırılmış olur. Cildin canlanmasını sağlar. Ciltte bir kuruluğa neden olmadan tazelik hissi verir. Hassas cilt yapısı bulunan kişilerin de kullanması uygundur. Cildin temizlenmesinin ardından ciltte bulunan sertliğin, siyah noktanın ve ölü hücrelerin ciltten temizlenmesi için peeling uygulaması gerekir. Cilde enerji vererek parlaklık sağlar. Peeling düzenli olarak kullanılmalıdır. leke kremini sitemizden sipariş verebilirsiniz.
+
 Nemlendirme Unutulmamalıdır
+
 Cilt bakım ürünleri arasında unutulmaması gereken bir üründe nemlendirici ürünlerdir. Erkeklerin cildi kadınların cildine oranla çok daha yağlıdır. Ancak yağlı bir cilt yapısı bulunsa da nemlendiriciye ihtiyaç vardır. Nemlendirici sayesinde yaşlılık belirtileri azaltılır. Kırışıklıkların oluşumunu önlemek amacı ile günlük olarak nemlendirici kullanılmalıdır. Normal ve yağlı cilt yapısına sahip olan kişilerin hafif losyon ya da nemlendirici jel ile ciltlerini nemlendirmeleri yeterlidir. Kuru cilt yapısına sahip olan kişilerin daha güçlü bir nemlendirici kullanmaları gerekir. Nemlendiricinin hem sabah hem de akşam düzenli olarak kullanılması gerekir.
 
 Cilt Temizliğinde Doğru Adres
